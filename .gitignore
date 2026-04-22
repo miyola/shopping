@@ -1,0 +1,29 @@
+# --- R 語言相關 ---
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# --- RStudio 相關 ---
+.Rproj.user/
+
+# --- 資料檔案 (建議忽略，因為它們可以透過腳本重新生成) ---
+*.db
+*.sqlite
+*.rds
+*.csv
+
+# --- 暫存與日誌 ---
+*.log
+.Rprev/
+
+# --- 作業系統相關 ---
+.DS_Store
+Thumbs.db
+
+# --- Shiny 相關 ---
+rsconnect/
+
+# --- RMarkdown 產出的暫存檔案 ---
+*_files/
+*_cache/
